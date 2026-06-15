@@ -1,0 +1,33 @@
+*{
+  margin : 0;
+  padding : 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+html,body{
+  height: 100%;
+  background-color: rgb(173, 69, 69);
+
+}
+h1{
+  background-color:rgb(226, 124, 124) ;
+  margin-left: 40%;
+  margin-top: 30px;
+  padding: 50px;
+  font-size: 70px;
+  height: 80%;
+  width: 20%;
+  display: flex;
+  justify-content:center ;
+}
+button{
+  background-color:rgb(226, 124, 124) ;
+  margin-left: 40%;
+  margin-top: 30px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content:space-between;
+
+  
+}
